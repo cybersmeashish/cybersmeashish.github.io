@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "scope": "Synthetic enterprise reference: one AWS account, GitHub, collaboration SaaS and CRM; one AI assistant. No live credentials or customer records.",
+  "identities": [
+    {
+      "id": "platform-admin",
+      "kind": "human",
+      "active": true,
+      "privileged": true,
+      "phishing_resistant_mfa": true,
+      "customer_data_access": true,
+      "permission_scope": "scoped",
+      "last_used_days_ago": 2,
+      "revocation_test": {
+        "status": "passed",
+        "evidence_ref": "synthetic:proposed/platform-admin/revocation-contract"
+      },
+      "activity_evidence_ref": "synthetic:proposed/platform-admin/activity-contract"
+    },
+    {
+      "id": "crm-export-connector",
+      "kind": "saas_integration",
+      "active": true,
+      "owner": "Enterprise integrations lead",
+      "credential_type": "temporary",
+      "customer_data_access": true,
+      "permission_scope": "scoped",
+      "last_used_days_ago": 3,
+      "revocation_test": {
+        "status": "passed",
+        "evidence_ref": "synthetic:proposed/crm-export-connector/revocation-contract"
+      },
+      "activity_evidence_ref": "synthetic:proposed/crm-export-connector/activity-contract"
+    },
+    {
+      "id": "support-ai-agent",
+      "kind": "ai_agent",
+      "active": true,
+      "owner": "AI platform lead",
+      "credential_type": "temporary",
+      "customer_data_access": true,
+      "permission_scope": "scoped",
+      "last_used_days_ago": 1,
+      "impact": "high",
+      "approval_required": true,
+      "allowed_datasets": [
+        "approved-support-records"
+      ],
+      "revocation_test": {
+        "status": "passed",
+        "evidence_ref": "synthetic:proposed/support-ai-agent/revocation-contract"
+      },
+      "activity_evidence_ref": "synthetic:proposed/support-ai-agent/activity-contract"
+    },
+    {
+      "id": "retired-build-connector",
+      "kind": "workload",
+      "active": false,
+      "owner": "Platform engineering",
+      "credential_type": "temporary",
+      "customer_data_access": false,
+      "last_used_days_ago": 120,
+      "revocation_test": {
+        "status": "passed",
+        "evidence_ref": "synthetic:proposed/retired-build-connector/revocation-contract"
+      },
+      "activity_evidence_ref": "synthetic:proposed/retired-build-connector/activity-contract",
+      "permission_scope": "scoped"
+    }
+  ]
+}

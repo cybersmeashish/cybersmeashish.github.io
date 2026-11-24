@@ -4,6 +4,11 @@
 
 An original personal website connecting business priorities, accountable security decisions and inspectable technical work.
 
+## Enterprise access and AI assurance portfolio
+
+[Inspect the portfolio](https://cybersmeashish.github.io/portfolio/) · [Case study](https://cybersmeashish.github.io/portfolio/case-study.html) · [Executive brief](https://cybersmeashish.github.io/portfolio/executive-brief.html) · [Tool source and tests](portfolio/reference/tool/README.md). The new portfolio adds a bounded AWS, SaaS and AI review service, reusable tool, collaboration method and synthetic evidence. Existing advisory material remains available.
+
+
 ## What the page communicates
 
 - Six service areas: resilience; customer, funds and IP protection; AI assurance; supplier assurance; sovereign technology; board and governance.

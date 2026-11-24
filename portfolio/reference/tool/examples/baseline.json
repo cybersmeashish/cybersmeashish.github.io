@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0",
+  "scope": "Synthetic enterprise reference: one AWS account, GitHub, collaboration SaaS and CRM; one AI assistant. No live credentials or customer records.",
+  "identities": [
+    {
+      "id": "platform-admin",
+      "kind": "human",
+      "active": true,
+      "privileged": true,
+      "phishing_resistant_mfa": false,
+      "customer_data_access": true,
+      "permission_scope": "broad",
+      "last_used_days_ago": 2,
+      "revocation_test": {
+        "status": "not_tested"
+      },
+      "activity_evidence_ref": null
+    },
+    {
+      "id": "crm-export-connector",
+      "kind": "saas_integration",
+      "active": true,
+      "owner": "",
+      "credential_type": "long_lived",
+      "customer_data_access": true,
+      "permission_scope": "broad",
+      "last_used_days_ago": 3,
+      "revocation_test": {
+        "status": "not_tested"
+      },
+      "activity_evidence_ref": null
+    },
+    {
+      "id": "support-ai-agent",
+      "kind": "ai_agent",
+      "active": true,
+      "owner": "AI platform lead",
+      "credential_type": "long_lived",
+      "customer_data_access": true,
+      "permission_scope": "broad",
+      "last_used_days_ago": 1,
+      "impact": "high",
+      "approval_required": false,
+      "allowed_datasets": [
+        "*"
+      ],
+      "revocation_test": {
+        "status": "not_tested"
+      },
+      "activity_evidence_ref": null
+    },
+    {
+      "id": "retired-build-connector",
+      "kind": "workload",
+      "active": true,
+      "owner": "Platform engineering",
+      "credential_type": "temporary",
+      "customer_data_access": false,
+      "last_used_days_ago": 120,
+      "revocation_test": {
+        "status": "passed",
+        "evidence_ref": "synthetic:baseline/revocation-record"
+      },
+      "activity_evidence_ref": "synthetic:baseline/activity-record"
+    }
+  ]
+}

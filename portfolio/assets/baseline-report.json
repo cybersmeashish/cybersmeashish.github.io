@@ -1,0 +1,457 @@
+{
+  "tool": "Access Evidence Review",
+  "version": "1.0.0",
+  "scope": "Synthetic enterprise reference: one AWS account, GitHub, collaboration SaaS and CRM; one AI assistant. No live credentials or customer records.",
+  "input_sha256": "7bc8e215eb505652c7c2dad46c278f9da6f84490ffc232beee44d127422265af",
+  "dormant_days": 90,
+  "summary": {
+    "failed": 10,
+    "needs_review": 6,
+    "passed": 8,
+    "not_applicable": 12
+  },
+  "checks": [
+    {
+      "rule_id": "AE01",
+      "identity_id": "platform-admin",
+      "title": "Privileged human authentication",
+      "severity": "high",
+      "status": "failed",
+      "reason": "Privileged human sign-in must meet the selected authentication requirement.",
+      "evidence_fields": [
+        "phishing_resistant_mfa"
+      ],
+      "remediation": "Use federated access and phishing-resistant MFA; test recovery and exceptions."
+    },
+    {
+      "rule_id": "AE02",
+      "identity_id": "platform-admin",
+      "title": "Non-human identity ownership",
+      "severity": "medium",
+      "status": "not_applicable",
+      "reason": "Rule is scoped to non-human identities.",
+      "evidence_fields": [
+        "kind"
+      ],
+      "remediation": "Assign an accountable owner and replacement owner."
+    },
+    {
+      "rule_id": "AE03",
+      "identity_id": "platform-admin",
+      "title": "Non-human credential lifetime",
+      "severity": "high",
+      "status": "not_applicable",
+      "reason": "Rule is scoped to non-human identities.",
+      "evidence_fields": [
+        "kind"
+      ],
+      "remediation": "Prefer short-lived federation; document a bounded exception where unsupported."
+    },
+    {
+      "rule_id": "AE04",
+      "identity_id": "platform-admin",
+      "title": "Customer-data permission boundary",
+      "severity": "high",
+      "status": "failed",
+      "reason": "The declared permission boundary must be scoped; this is not AWS effective-policy evaluation.",
+      "evidence_fields": [
+        "customer_data_access",
+        "permission_scope"
+      ],
+      "remediation": "Restrict actions and resources to the approved business task; validate effective policies separately."
+    },
+    {
+      "rule_id": "AE05",
+      "identity_id": "platform-admin",
+      "title": "Dormant active access",
+      "severity": "medium",
+      "status": "passed",
+      "reason": "Active access unused for at least 90 days needs dependency review; this is a chosen threshold, not an AWS mandate.",
+      "evidence_fields": [
+        "last_used_days_ago"
+      ],
+      "remediation": "Confirm dependencies, then disable or justify unused access with an expiry."
+    },
+    {
+      "rule_id": "AE06",
+      "identity_id": "platform-admin",
+      "title": "High-impact AI action approval",
+      "severity": "high",
+      "status": "not_applicable",
+      "reason": "Rule is scoped to AI agents.",
+      "evidence_fields": [
+        "kind"
+      ],
+      "remediation": "Enforce approval outside the model before high-impact actions; test bypass attempts."
+    },
+    {
+      "rule_id": "AE07",
+      "identity_id": "platform-admin",
+      "title": "AI data boundary",
+      "severity": "high",
+      "status": "not_applicable",
+      "reason": "Rule is scoped to AI agents.",
+      "evidence_fields": [
+        "kind"
+      ],
+      "remediation": "Define allowed datasets and enforce the boundary in retrieval and tools."
+    },
+    {
+      "rule_id": "AE08",
+      "identity_id": "platform-admin",
+      "title": "Revocation evidence",
+      "severity": "medium",
+      "status": "needs_review",
+      "reason": "A passing assertion without an evidence reference is insufficient. The referenced evidence is not authenticated by this tool.",
+      "evidence_fields": [
+        "revocation_test"
+      ],
+      "remediation": "Test removal of effective access, including issued sessions and downstream tokens."
+    },
+    {
+      "rule_id": "AE09",
+      "identity_id": "platform-admin",
+      "title": "Attributable activity evidence",
+      "severity": "medium",
+      "status": "needs_review",
+      "reason": "An activity-evidence reference is required; the tool cannot validate coverage, integrity or retention.",
+      "evidence_fields": [
+        "activity_evidence_ref"
+      ],
+      "remediation": "Verify relevant reads and actions are recorded with actor, resource, time and outcome."
+    },
+    {
+      "rule_id": "AE02",
+      "identity_id": "crm-export-connector",
+      "title": "Non-human identity ownership",
+      "severity": "medium",
+      "status": "failed",
+      "reason": "Ownership is required for non-human access.",
+      "evidence_fields": [
+        "owner"
+      ],
+      "remediation": "Assign an accountable owner and replacement owner."
+    },
+    {
+      "rule_id": "AE03",
+      "identity_id": "crm-export-connector",
+      "title": "Non-human credential lifetime",
+      "severity": "high",
+      "status": "failed",
+      "reason": "Temporary credentials are the selected reference requirement; exceptions need human review.",
+      "evidence_fields": [
+        "credential_type"
+      ],
+      "remediation": "Prefer short-lived federation; document a bounded exception where unsupported."
+    },
+    {
+      "rule_id": "AE01",
+      "identity_id": "crm-export-connector",
+      "title": "Privileged human authentication",
+      "severity": "high",
+      "status": "not_applicable",
+      "reason": "Human authentication rule does not apply to non-human identities.",
+      "evidence_fields": [
+        "kind"
+      ],
+      "remediation": "Use federated access and phishing-resistant MFA; test recovery and exceptions."
+    },
+    {
+      "rule_id": "AE04",
+      "identity_id": "crm-export-connector",
+      "title": "Customer-data permission boundary",
+      "severity": "high",
+      "status": "failed",
+      "reason": "The declared permission boundary must be scoped; this is not AWS effective-policy evaluation.",
+      "evidence_fields": [
+        "customer_data_access",
+        "permission_scope"
+      ],
+      "remediation": "Restrict actions and resources to the approved business task; validate effective policies separately."
+    },
+    {
+      "rule_id": "AE05",
+      "identity_id": "crm-export-connector",
+      "title": "Dormant active access",
+      "severity": "medium",
+      "status": "passed",
+      "reason": "Active access unused for at least 90 days needs dependency review; this is a chosen threshold, not an AWS mandate.",
+      "evidence_fields": [
+        "last_used_days_ago"
+      ],
+      "remediation": "Confirm dependencies, then disable or justify unused access with an expiry."
+    },
+    {
+      "rule_id": "AE06",
+      "identity_id": "crm-export-connector",
+      "title": "High-impact AI action approval",
+      "severity": "high",
+      "status": "not_applicable",
+      "reason": "Rule is scoped to AI agents.",
+      "evidence_fields": [
+        "kind"
+      ],
+      "remediation": "Enforce approval outside the model before high-impact actions; test bypass attempts."
+    },
+    {
+      "rule_id": "AE07",
+      "identity_id": "crm-export-connector",
+      "title": "AI data boundary",
+      "severity": "high",
+      "status": "not_applicable",
+      "reason": "Rule is scoped to AI agents.",
+      "evidence_fields": [
+        "kind"
+      ],
+      "remediation": "Define allowed datasets and enforce the boundary in retrieval and tools."
+    },
+    {
+      "rule_id": "AE08",
+      "identity_id": "crm-export-connector",
+      "title": "Revocation evidence",
+      "severity": "medium",
+      "status": "needs_review",
+      "reason": "A passing assertion without an evidence reference is insufficient. The referenced evidence is not authenticated by this tool.",
+      "evidence_fields": [
+        "revocation_test"
+      ],
+      "remediation": "Test removal of effective access, including issued sessions and downstream tokens."
+    },
+    {
+      "rule_id": "AE09",
+      "identity_id": "crm-export-connector",
+      "title": "Attributable activity evidence",
+      "severity": "medium",
+      "status": "needs_review",
+      "reason": "An activity-evidence reference is required; the tool cannot validate coverage, integrity or retention.",
+      "evidence_fields": [
+        "activity_evidence_ref"
+      ],
+      "remediation": "Verify relevant reads and actions are recorded with actor, resource, time and outcome."
+    },
+    {
+      "rule_id": "AE02",
+      "identity_id": "support-ai-agent",
+      "title": "Non-human identity ownership",
+      "severity": "medium",
+      "status": "passed",
+      "reason": "Ownership is required for non-human access.",
+      "evidence_fields": [
+        "owner"
+      ],
+      "remediation": "Assign an accountable owner and replacement owner."
+    },
+    {
+      "rule_id": "AE03",
+      "identity_id": "support-ai-agent",
+      "title": "Non-human credential lifetime",
+      "severity": "high",
+      "status": "failed",
+      "reason": "Temporary credentials are the selected reference requirement; exceptions need human review.",
+      "evidence_fields": [
+        "credential_type"
+      ],
+      "remediation": "Prefer short-lived federation; document a bounded exception where unsupported."
+    },
+    {
+      "rule_id": "AE01",
+      "identity_id": "support-ai-agent",
+      "title": "Privileged human authentication",
+      "severity": "high",
+      "status": "not_applicable",
+      "reason": "Human authentication rule does not apply to non-human identities.",
+      "evidence_fields": [
+        "kind"
+      ],
+      "remediation": "Use federated access and phishing-resistant MFA; test recovery and exceptions."
+    },
+    {
+      "rule_id": "AE04",
+      "identity_id": "support-ai-agent",
+      "title": "Customer-data permission boundary",
+      "severity": "high",
+      "status": "failed",
+      "reason": "The declared permission boundary must be scoped; this is not AWS effective-policy evaluation.",
+      "evidence_fields": [
+        "customer_data_access",
+        "permission_scope"
+      ],
+      "remediation": "Restrict actions and resources to the approved business task; validate effective policies separately."
+    },
+    {
+      "rule_id": "AE05",
+      "identity_id": "support-ai-agent",
+      "title": "Dormant active access",
+      "severity": "medium",
+      "status": "passed",
+      "reason": "Active access unused for at least 90 days needs dependency review; this is a chosen threshold, not an AWS mandate.",
+      "evidence_fields": [
+        "last_used_days_ago"
+      ],
+      "remediation": "Confirm dependencies, then disable or justify unused access with an expiry."
+    },
+    {
+      "rule_id": "AE06",
+      "identity_id": "support-ai-agent",
+      "title": "High-impact AI action approval",
+      "severity": "high",
+      "status": "failed",
+      "reason": "High-impact actions require an external approval gate in this reference design.",
+      "evidence_fields": [
+        "approval_required"
+      ],
+      "remediation": "Enforce approval outside the model before high-impact actions; test bypass attempts."
+    },
+    {
+      "rule_id": "AE07",
+      "identity_id": "support-ai-agent",
+      "title": "AI data boundary",
+      "severity": "high",
+      "status": "failed",
+      "reason": "An explicit, non-wildcard dataset boundary is required. Enforcement must be tested separately.",
+      "evidence_fields": [
+        "allowed_datasets"
+      ],
+      "remediation": "Define allowed datasets and enforce the boundary in retrieval and tools."
+    },
+    {
+      "rule_id": "AE08",
+      "identity_id": "support-ai-agent",
+      "title": "Revocation evidence",
+      "severity": "medium",
+      "status": "needs_review",
+      "reason": "A passing assertion without an evidence reference is insufficient. The referenced evidence is not authenticated by this tool.",
+      "evidence_fields": [
+        "revocation_test"
+      ],
+      "remediation": "Test removal of effective access, including issued sessions and downstream tokens."
+    },
+    {
+      "rule_id": "AE09",
+      "identity_id": "support-ai-agent",
+      "title": "Attributable activity evidence",
+      "severity": "medium",
+      "status": "needs_review",
+      "reason": "An activity-evidence reference is required; the tool cannot validate coverage, integrity or retention.",
+      "evidence_fields": [
+        "activity_evidence_ref"
+      ],
+      "remediation": "Verify relevant reads and actions are recorded with actor, resource, time and outcome."
+    },
+    {
+      "rule_id": "AE02",
+      "identity_id": "retired-build-connector",
+      "title": "Non-human identity ownership",
+      "severity": "medium",
+      "status": "passed",
+      "reason": "Ownership is required for non-human access.",
+      "evidence_fields": [
+        "owner"
+      ],
+      "remediation": "Assign an accountable owner and replacement owner."
+    },
+    {
+      "rule_id": "AE03",
+      "identity_id": "retired-build-connector",
+      "title": "Non-human credential lifetime",
+      "severity": "high",
+      "status": "passed",
+      "reason": "Temporary credentials are the selected reference requirement; exceptions need human review.",
+      "evidence_fields": [
+        "credential_type"
+      ],
+      "remediation": "Prefer short-lived federation; document a bounded exception where unsupported."
+    },
+    {
+      "rule_id": "AE01",
+      "identity_id": "retired-build-connector",
+      "title": "Privileged human authentication",
+      "severity": "high",
+      "status": "not_applicable",
+      "reason": "Human authentication rule does not apply to non-human identities.",
+      "evidence_fields": [
+        "kind"
+      ],
+      "remediation": "Use federated access and phishing-resistant MFA; test recovery and exceptions."
+    },
+    {
+      "rule_id": "AE04",
+      "identity_id": "retired-build-connector",
+      "title": "Customer-data permission boundary",
+      "severity": "high",
+      "status": "not_applicable",
+      "reason": "No customer-data access is declared in this inventory.",
+      "evidence_fields": [
+        "customer_data_access"
+      ],
+      "remediation": "Restrict actions and resources to the approved business task; validate effective policies separately."
+    },
+    {
+      "rule_id": "AE05",
+      "identity_id": "retired-build-connector",
+      "title": "Dormant active access",
+      "severity": "medium",
+      "status": "failed",
+      "reason": "Active access unused for at least 90 days needs dependency review; this is a chosen threshold, not an AWS mandate.",
+      "evidence_fields": [
+        "last_used_days_ago"
+      ],
+      "remediation": "Confirm dependencies, then disable or justify unused access with an expiry."
+    },
+    {
+      "rule_id": "AE06",
+      "identity_id": "retired-build-connector",
+      "title": "High-impact AI action approval",
+      "severity": "high",
+      "status": "not_applicable",
+      "reason": "Rule is scoped to AI agents.",
+      "evidence_fields": [
+        "kind"
+      ],
+      "remediation": "Enforce approval outside the model before high-impact actions; test bypass attempts."
+    },
+    {
+      "rule_id": "AE07",
+      "identity_id": "retired-build-connector",
+      "title": "AI data boundary",
+      "severity": "high",
+      "status": "not_applicable",
+      "reason": "Rule is scoped to AI agents.",
+      "evidence_fields": [
+        "kind"
+      ],
+      "remediation": "Define allowed datasets and enforce the boundary in retrieval and tools."
+    },
+    {
+      "rule_id": "AE08",
+      "identity_id": "retired-build-connector",
+      "title": "Revocation evidence",
+      "severity": "medium",
+      "status": "passed",
+      "reason": "A passing assertion without an evidence reference is insufficient. The referenced evidence is not authenticated by this tool.",
+      "evidence_fields": [
+        "revocation_test"
+      ],
+      "remediation": "Test removal of effective access, including issued sessions and downstream tokens."
+    },
+    {
+      "rule_id": "AE09",
+      "identity_id": "retired-build-connector",
+      "title": "Attributable activity evidence",
+      "severity": "medium",
+      "status": "passed",
+      "reason": "An activity-evidence reference is required; the tool cannot validate coverage, integrity or retention.",
+      "evidence_fields": [
+        "activity_evidence_ref"
+      ],
+      "remediation": "Verify relevant reads and actions are recorded with actor, resource, time and outcome."
+    }
+  ],
+  "interpretation": "Results describe analyst-supplied metadata only. Zero failed checks is not a security, compliance or production-readiness conclusion.",
+  "limitations": [
+    "No live collection or effective IAM/SCP/resource-policy evaluation.",
+    "No verification of evidence references or control enforcement.",
+    "No prompt-injection, tenant-isolation, data-location or sovereignty validation.",
+    "No credential, access or infrastructure changes."
+  ]
+}
