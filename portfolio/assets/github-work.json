@@ -1,0 +1,307 @@
+{
+  "reviewed_on": "2026-11-24",
+  "profile_url": "https://github.com/cybersmeashish",
+  "projects": [
+    {
+      "repository": "cybersmeashish.github.io",
+      "title": "Access Evidence Review",
+      "badge": "Offline tool",
+      "categories": [
+        "cloud",
+        "research"
+      ],
+      "description": "Review normalized identity evidence with reusable fixtures and documented limitations.",
+      "url": "https://github.com/cybersmeashish/cybersmeashish.github.io/tree/main/portfolio/reference/tool",
+      "source_description": "Ashish Srivastava \u2014 vCISO advisory, security transformation and AI assurance. Business priorities, scoped delivery and inspectable research evidence."
+    },
+    {
+      "repository": "sovereign-AI",
+      "title": "Sovereign AI & Security",
+      "badge": "Reference implementation",
+      "categories": [
+        "cloud",
+        "ai"
+      ],
+      "description": "Explore placement, retrieval and tool authority, offline policy bundles, and reference infrastructure.",
+      "url": "https://github.com/cybersmeashish/sovereign-AI",
+      "source_description": "Sovereign AI & Security: placement, retrieval and tool authority, offline policy bundles, evidence, and reference infrastructure."
+    },
+    {
+      "repository": "enterprise-ai-security-architectures",
+      "title": "Enterprise AI Security",
+      "badge": "Architecture reference",
+      "categories": [
+        "ai"
+      ],
+      "description": "Inspect governed model access, controlled tools, deployment blueprints and AI governance evidence.",
+      "url": "https://github.com/cybersmeashish/enterprise-ai-security-architectures",
+      "source_description": "Enterprise AI security architectures: governed model access, controlled tools, sovereign deployment blueprints and traceable AI governance evidence."
+    },
+    {
+      "repository": "sovereign-disconnected-cloud-security",
+      "title": "Sovereign & Disconnected Cloud",
+      "badge": "Reference research",
+      "categories": [
+        "cloud"
+      ],
+      "description": "Review local authority, signed updates, monitoring, recovery and cryptographic compatibility research.",
+      "url": "https://github.com/cybersmeashish/sovereign-disconnected-cloud-security",
+      "source_description": "Sovereign/disconnected cloud security research: 28 reference contributions connecting local authority, signed updates, monitoring, recovery, PQ compatibility, sovereign AI and industry decision briefs."
+    },
+    {
+      "repository": "modern-soc-design",
+      "title": "Modern SOC Design",
+      "badge": "Architecture reference",
+      "categories": [
+        "ai",
+        "advisory"
+      ],
+      "description": "Explore security operations architecture, deployment patterns, evidence gates and AI authority.",
+      "url": "https://github.com/cybersmeashish/modern-soc-design",
+      "source_description": "Modern SOC architecture reference: 24 layers, 20 deployment patterns, 224 design constraints, evidence gates, sovereign/disconnected operations, AI authority and planning models."
+    },
+    {
+      "repository": "ashish-vciso-repo",
+      "title": "vCISO Security Transformation",
+      "badge": "Advisory framework",
+      "categories": [
+        "advisory"
+      ],
+      "description": "Inspect the security transformation playbook, industry decision maps and control-evidence framework.",
+      "url": "https://github.com/cybersmeashish/ashish-vciso-repo",
+      "source_description": "Security transformation playbook, industry decision maps, and a reusable control-evidence framework."
+    },
+    {
+      "repository": "cloud-and-sovereign-security-labs",
+      "title": "Cloud & Sovereign Security Labs",
+      "badge": "Local experiment",
+      "categories": [
+        "cloud",
+        "research"
+      ],
+      "description": "Inspect an isolated-site service experiment covering policy expiry and dependency failure.",
+      "url": "https://github.com/cybersmeashish/cloud-and-sovereign-security-labs",
+      "source_description": "Cloud and sovereign-security labs: Isolated-site service: policy expiry and dependency failure. Actual local HTTP/isolation experiment; no cloud-provider deployment."
+    },
+    {
+      "repository": "sovereign-landing-zone",
+      "title": "Sovereign Landing Zone",
+      "badge": "Reference design",
+      "categories": [
+        "cloud",
+        "advisory"
+      ],
+      "description": "Review jurisdiction, identity, operator authority, key and dependency boundaries with acceptance evidence.",
+      "url": "https://github.com/cybersmeashish/sovereign-landing-zone",
+      "source_description": "Sovereign landing-zone reference design: jurisdiction, identity, operator authority, keys, network boundaries, local dependencies, and acceptance evidence."
+    },
+    {
+      "repository": "security-assurance-tools",
+      "title": "Security Assurance Tools",
+      "badge": "Runnable tool",
+      "categories": [
+        "research"
+      ],
+      "description": "Inspect the bounded offline Evidence Bundle Checker, negative fixtures and authenticity limitations.",
+      "url": "https://github.com/cybersmeashish/security-assurance-tools",
+      "source_description": "A signature security tool: Evidence Bundle Checker: bounded offline manifest validation. Runnable local CLI with negative fixtures; unsigned manifests do not prove authenticity."
+    },
+    {
+      "repository": "vulnerability-research-and-disclosures",
+      "title": "Vulnerability Research",
+      "badge": "Synthetic reproduction",
+      "categories": [
+        "research"
+      ],
+      "description": "Explore a document-revocation gap reproduction and correction in an owned synthetic environment.",
+      "url": "https://github.com/cybersmeashish/vulnerability-research-and-disclosures",
+      "source_description": "Original vulnerability research: Revocation gap between document lookup and cached hydration. Owned synthetic reproduction and correction; no vendor vulnerability or CVE claimed."
+    },
+    {
+      "repository": "security-detections-and-fixes",
+      "title": "Security Detections & Fixes",
+      "badge": "Detection experiment",
+      "categories": [
+        "research"
+      ],
+      "description": "Inspect a stale-permission detection proposal and tested reference matcher, with scope and limits.",
+      "url": "https://github.com/cybersmeashish/security-detections-and-fixes",
+      "source_description": "Useful defensive contributions: Detect allowed document hydration with a stale permission epoch. Experimental Sigma proposal and tested reference matcher; no upstream acceptance claimed."
+    },
+    {
+      "repository": "ai-security-evaluations",
+      "title": "AI Security Evaluations",
+      "badge": "Evaluation experiment",
+      "categories": [
+        "ai",
+        "research"
+      ],
+      "description": "Explore learned-encoder experiments and the distinction between similarity and authorization.",
+      "url": "https://github.com/cybersmeashish/ai-security-evaluations",
+      "source_description": "AI security experiments: Semantic similarity is not permission or query equivalence. Actual local learned-encoder experiment on synthetic pairs; no answering LLM."
+    },
+    {
+      "repository": "ai-in-security",
+      "title": "AI in Security Operations",
+      "badge": "Research roadmap",
+      "categories": [
+        "ai"
+      ],
+      "description": "Explore consolidated AI-agent and SOC research, evaluation questions and linked security controls.",
+      "url": "https://github.com/cybersmeashish/ai-in-security",
+      "source_description": "AI for security operations: consolidated agent/SOC research roadmap, evaluation questions, and links to implemented security controls."
+    },
+    {
+      "repository": "security-executive-briefs",
+      "title": "Security Executive Briefs",
+      "badge": "Decision materials",
+      "categories": [
+        "advisory"
+      ],
+      "description": "Read original executive security decisions connected to bounded reference-lab evidence.",
+      "url": "https://github.com/cybersmeashish/security-executive-briefs",
+      "source_description": "Executive communication: Fund authorization freshness before expanding AI retrieval. Original executive decision brief linked to bounded lab evidence; no client outcomes."
+    },
+    {
+      "repository": "post-quantum-security-research",
+      "title": "Post-Quantum Security Research",
+      "badge": "Compatibility experiment",
+      "categories": [
+        "research"
+      ],
+      "description": "Inspect purpose-aware ML-KEM and ML-DSA compatibility smoke studies and their limitations.",
+      "url": "https://github.com/cybersmeashish/post-quantum-security-research",
+      "source_description": "Post-quantum engineering: ML-KEM and ML-DSA: purpose-aware compatibility smoke study. Maintained-library local crypto smoke tests; no FIPS validation or production protocol claim."
+    },
+    {
+      "repository": "secure-coding-examples",
+      "title": "Application Authorization",
+      "badge": "Synthetic security lab",
+      "categories": [
+        "research"
+      ],
+      "description": "Explore object-authorization examples, tenant-bound checks and regression cases.",
+      "url": "https://github.com/cybersmeashish/secure-coding-examples",
+      "source_description": "Synthetic object-authorization lab: vulnerable baseline, tenant-bound access checks, and regression cases."
+    },
+    {
+      "repository": "cybernonics_tools",
+      "title": "Cybernonics Security Tools",
+      "badge": "Reference tools",
+      "categories": [
+        "ai",
+        "research"
+      ],
+      "description": "Inspect an agent honeypot, network architecture tools and browser-based assessment aids.",
+      "url": "https://github.com/cybersmeashish/cybernonics_tools",
+      "source_description": "Agent honeypot reference implementation, network security architecture tools, and browser-based assessment aids."
+    },
+    {
+      "repository": "Ashish-research",
+      "title": "Connected Security Research",
+      "badge": "Research notes",
+      "categories": [
+        "research",
+        "advisory"
+      ],
+      "description": "Explore primary-source notes, synthetic reference designs and an evidence-led research agenda.",
+      "url": "https://github.com/cybersmeashish/Ashish-research",
+      "source_description": "Primary-source security research notes, synthetic reference designs, and an evidence-led research agenda."
+    },
+    {
+      "repository": "security-research-and-assessments",
+      "title": "Security Research & Assessments",
+      "badge": "Parameter study",
+      "categories": [
+        "research"
+      ],
+      "description": "Inspect access decisions under uncertain local time, with explicit clock-bound assumptions.",
+      "url": "https://github.com/cybersmeashish/security-research-and-assessments",
+      "source_description": "Inspectable research and assessments: Access decisions under uncertain local time. Synthetic parameter study with observations and explicit clock-bound assumptions."
+    },
+    {
+      "repository": "CISO-blueprint-and-tools-for-Financial-and-Professional-Services",
+      "title": "Financial & Professional Services",
+      "badge": "Industry workspace",
+      "categories": [
+        "industry",
+        "advisory"
+      ],
+      "description": "Explore sector blueprints, tools, research and evidence for financial and professional services.",
+      "url": "https://github.com/cybersmeashish/CISO-blueprint-and-tools-for-Financial-and-Professional-Services",
+      "source_description": "CISO blueprints and tools for Financial & Professional Services: organised sub-industry workspaces for architecture, tooling, research and evidence. Content stages are explicit."
+    },
+    {
+      "repository": "CISO-blueprint-and-tools-for-Energy-Utilities-and-Natural-Resources",
+      "title": "Energy, Utilities & Natural Resources",
+      "badge": "Industry workspace",
+      "categories": [
+        "industry",
+        "advisory"
+      ],
+      "description": "Explore sector blueprints, tools, research and evidence for energy and natural-resource environments.",
+      "url": "https://github.com/cybersmeashish/CISO-blueprint-and-tools-for-Energy-Utilities-and-Natural-Resources",
+      "source_description": "CISO blueprints and tools for Energy, Utilities & Natural Resources: organised sub-industry workspaces for architecture, tooling, research and evidence. Content stages are explicit."
+    },
+    {
+      "repository": "CISO-blueprint-and-tools-for-Technology-Media-and-Telecom",
+      "title": "Technology, Media & Telecom",
+      "badge": "Industry workspace",
+      "categories": [
+        "industry",
+        "advisory"
+      ],
+      "description": "Explore sector blueprints, tools, research and evidence for technology, media and telecom.",
+      "url": "https://github.com/cybersmeashish/CISO-blueprint-and-tools-for-Technology-Media-and-Telecom",
+      "source_description": "CISO blueprints and tools for Technology, Media & Telecom (TMT): organised sub-industry workspaces for architecture, tooling, research and evidence. Content stages are explicit."
+    },
+    {
+      "repository": "CISO-blueprint-and-tools-for-Consumer-and-Retail",
+      "title": "Consumer & Retail",
+      "badge": "Industry workspace",
+      "categories": [
+        "industry",
+        "advisory"
+      ],
+      "description": "Explore sector blueprints, tools, research and evidence for consumer and retail environments.",
+      "url": "https://github.com/cybersmeashish/CISO-blueprint-and-tools-for-Consumer-and-Retail",
+      "source_description": "CISO blueprints and tools for Consumer & Retail: organised sub-industry workspaces for architecture, tooling, research and evidence. Content stages are explicit."
+    },
+    {
+      "repository": "CISO-blueprint-and-tools-for-Industrial-and-Manufacturing",
+      "title": "Industrial & Manufacturing",
+      "badge": "Industry workspace",
+      "categories": [
+        "industry",
+        "advisory"
+      ],
+      "description": "Explore sector blueprints, tools, research and evidence for industrial and manufacturing environments.",
+      "url": "https://github.com/cybersmeashish/CISO-blueprint-and-tools-for-Industrial-and-Manufacturing",
+      "source_description": "CISO blueprints and tools for Industrial & Manufacturing: organised sub-industry workspaces for architecture, tooling, research and evidence. Content stages are explicit."
+    },
+    {
+      "repository": "CISO-blueprint-and-tools-for-Healthcare-and-Life-Sciences",
+      "title": "Healthcare & Life Sciences",
+      "badge": "Industry workspace",
+      "categories": [
+        "industry",
+        "advisory"
+      ],
+      "description": "Explore sector blueprints, tools, research and evidence for healthcare and life sciences.",
+      "url": "https://github.com/cybersmeashish/CISO-blueprint-and-tools-for-Healthcare-and-Life-Sciences",
+      "source_description": "CISO blueprints and tools for Healthcare & Life Sciences: organised sub-industry workspaces for architecture, tooling, research and evidence. Content stages are explicit."
+    },
+    {
+      "repository": "CISO-blueprint-and-tools-for-Logistics-Public-Sector-and-Others",
+      "title": "Logistics, Public Sector & Others",
+      "badge": "Industry workspace",
+      "categories": [
+        "industry",
+        "advisory"
+      ],
+      "description": "Explore sector blueprints, tools, research and evidence for logistics and public-sector environments.",
+      "url": "https://github.com/cybersmeashish/CISO-blueprint-and-tools-for-Logistics-Public-Sector-and-Others",
+      "source_description": "CISO blueprints and tools for Logistics, Public Sector & Others: organised sub-industry workspaces for architecture, tooling, research and evidence. Content stages are explicit."
+    }
+  ]
+}

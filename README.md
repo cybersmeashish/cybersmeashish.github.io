@@ -6,6 +6,8 @@ An original personal website connecting business priorities, accountable securit
 
 ## Enterprise access and AI assurance portfolio
 
+The portfolio includes 26 clickable GitHub work tiles with category filters, project search and a full-repository link. Tiles link to current public repositories; reference work, experiments and industry workspace stages are labelled.
+
 [Inspect the portfolio](https://cybersmeashish.github.io/portfolio/) · [Case study](https://cybersmeashish.github.io/portfolio/case-study.html) · [Executive brief](https://cybersmeashish.github.io/portfolio/executive-brief.html) · [Tool source and tests](portfolio/reference/tool/README.md). The new portfolio adds a bounded AWS, SaaS and AI review service, reusable tool, collaboration method and synthetic evidence. Existing advisory material remains available.
 
 

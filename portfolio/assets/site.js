@@ -30,3 +30,30 @@
     document.getElementById('evidence-filter').addEventListener('change',render);render();
   }
 })();
+
+(function(){
+  'use strict';
+  const section=document.getElementById('github-work');
+  if(!section)return;
+  const tiles=Array.from(section.querySelectorAll('.github-tile'));
+  const buttons=Array.from(section.querySelectorAll('[data-project-filter]'));
+  const search=document.getElementById('github-search');
+  const more=document.getElementById('github-show-more');
+  let category='all',expanded=false;
+  function render(){
+    const query=search.value.trim().toLowerCase();
+    const matches=tiles.filter(tile=>(category==='all'||tile.dataset.categories.split(' ').includes(category))&&(!query||(tile.textContent+' '+tile.dataset.repository).toLowerCase().includes(query)));
+    const shown=expanded||query?matches:matches.slice(0,6);
+    const visible=new Set(shown);tiles.forEach(tile=>{tile.hidden=!visible.has(tile);});
+    document.getElementById('github-count').textContent='Showing '+shown.length+' of '+matches.length+' projects'+(category==='all'&&!query?'':' matching this selection')+'. Links open GitHub in a new tab.';
+    document.getElementById('github-empty').hidden=matches.length!==0;
+    more.hidden=!!query||matches.length<=6;
+    more.textContent=expanded?'Show fewer projects':'Show all '+matches.length+' projects';
+    more.setAttribute('aria-expanded',String(expanded));
+    buttons.forEach(button=>button.setAttribute('aria-pressed',String(button.dataset.projectFilter===category)));
+  }
+  buttons.forEach(button=>button.addEventListener('click',()=>{category=button.dataset.projectFilter;expanded=false;render();}));
+  search.addEventListener('input',()=>{expanded=false;render();});
+  more.addEventListener('click',()=>{expanded=!expanded;render();});
+  render();
+})();

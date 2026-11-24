@@ -22,3 +22,9 @@ Confirm the professional description and public contact path; inspect the lab an
 5. Replace a reference card with an approved case: contribution, baseline, change, measured outcome, reviewer, residual risk and attribution.
 
 Do not claim the reference fixture is a production implementation or that service positioning establishes a track record.
+
+## GitHub work tiles
+
+The published portfolio contains 26 selected clickable GitHub project tiles, grouped by cloud, AI, research, advisory and industry. Each whole tile opens the relevant repository in a new tab. Six tiles are shown initially; visitors can search, filter or show all. The full-repository button opens the GitHub profile. Labels describe reference projects, experiments and workspaces, not client outcomes.
+
+The tile markup is in site/index.html; assets/github-work.json records the reviewed repository metadata. Keep the static markup and catalog record in sync when changing links or descriptions.
