@@ -36,3 +36,16 @@ The website uses GitHub Pages from the `main` branch root. The engagement button
 The vCISO language describes the proposed advisory offering. Timelines are scoped targets with stated prerequisites. Published technical observations are synthetic reference-lab results; they do not establish successful client delivery, certification or financial savings. No government, bank or consulting-firm endorsement is asserted.
 
 See [the evidence register](docs/evidence-register.md) before changing outcome claims.
+
+## Four free business assessments
+
+Focused initial reviews with no assessment fee or obligation to purchase follow-on work. Scope, input handling and availability are agreed before kickoff; the proposed report target is 5–7 business days after complete agreed inputs.
+
+- [Free PQC Readiness Assessment & Migration Plan](https://cybersmeashish.github.io/assessments/pqc-readiness/): Find quantum-vulnerable cryptography in one business service. Get an inventory, risk ranking and phased migration roadmap.
+- [Free DPDP Act Compliance Assessment](https://cybersmeashish.github.io/assessments/dpdp-compliance/): Review one personal-data journey against India’s DPDP framework, with a gap register and fixes mapped to AWS implementation options.
+- [Free Cloud Security Review](https://cybersmeashish.github.io/assessments/cloud-security/): Review IAM, detection, data protection and incident readiness for one AWS workload. Receive prioritized findings, owners and a practical remediation backlog.
+- [Free AI Security Review](https://cybersmeashish.github.io/assessments/ai-security/): Review one GenAI, RAG or agent workflow for prompt injection, leakage, excessive permissions and governance gaps. Get test cases and a prioritized control plan.
+
+Each page includes scope, deliverables, evidence requirements, synthetic examples, proposed follow-on actions, primary references, a briefing kit and an editable CSV register. The DPDP page records phased commencement and maps AWS options to organizational responsibilities. The GitHub request channel is public; evidence must use a separately agreed private channel.
+
+To maintain these offers, edit their HTML pages, update the dated reference baseline and keep scope, downloads, homepage cards and profile links consistent. No production result, client endorsement, legal certification or universal defense effectiveness is asserted.

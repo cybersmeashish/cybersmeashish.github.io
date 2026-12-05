@@ -1,0 +1,85 @@
+/* Shared styling for the four scoped assessment offers. No third-party assets. */
+.free-assessments{background:#eaf0e8;border-bottom:1px solid var(--line)}
+.assessment-offers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.assessment-offers article{background:#fcfcf8;border:1px solid #cbd7c5;padding:26px;display:flex;flex-direction:column}
+.offer-number{font-size:10px;letter-spacing:.1em;color:#526c49;display:block;margin-bottom:23px;font-weight:700}
+.assessment-offers h3{font-size:21px;line-height:1.35}
+.assessment-offers p{font-size:13px;color:var(--muted)}
+.assessment-offers a{font-size:12px;font-weight:700;margin-top:auto;padding-top:18px;border-top:1px solid var(--line)}
+.offer-note{font-size:12px;margin:24px 0 0;max-width:900px;color:var(--muted)}
+.assessment-hero{padding:35px 0 64px;border-bottom:1px solid var(--line);background:linear-gradient(115deg,#f7f7f0 65%,#e8eddf)}
+.breadcrumb{display:inline-block;font-size:12px;margin-bottom:40px;text-decoration:underline;text-underline-offset:4px}
+.assessment-hero-grid{display:grid;grid-template-columns:1.22fr .78fr;gap:64px;align-items:start}
+.assessment-hero h1{font-size:clamp(40px,4.4vw,62px);line-height:1.13;letter-spacing:-.04em}
+.assessment-hero .eyebrow{font-size:11px;max-width:620px}
+.assessment-intro{font-size:18px;line-height:1.7;max-width:640px;color:#415b54}
+.assessment-brief{background:var(--ink);color:var(--paper);padding:30px}
+.assessment-brief>.eyebrow{display:block;color:var(--lime);margin-bottom:15px;font-size:10px}
+.assessment-brief h2{font-size:29px;letter-spacing:-.02em}
+.assessment-brief dl{margin:24px 0 0}
+.assessment-brief dl>div{border-top:1px solid #4d665d;padding:14px 0;display:grid;gap:6px}
+.assessment-brief dt{font-size:10px;letter-spacing:.08em;text-transform:uppercase;color:#b4c5b3}
+.assessment-brief dd{font-size:13px;margin:0}
+.assessment-brief dl>div:last-child{padding-bottom:0}
+.assessment-layout{display:grid;grid-template-columns:210px minmax(0,1fr);gap:66px;align-items:start;padding-bottom:80px}
+.assessment-toc{position:sticky;top:125px;padding:42px 0 24px}
+.assessment-toc .eyebrow{font-size:10px;margin-bottom:15px}
+.assessment-toc nav{display:flex;flex-direction:column;align-items:stretch;gap:0;font-size:12px;border-left:1px solid var(--line)}
+.assessment-toc nav a{padding:7px 0 7px 15px;line-height:1.5}
+.toc-home{font-size:11px;display:inline-block;margin-top:25px;text-decoration:underline}
+.assessment-section{padding:50px 0;border-bottom:1px solid var(--line);scroll-margin-top:110px}
+.assessment-section .eyebrow{font-size:10px;margin-bottom:16px}
+.assessment-section h2{font-size:38px;max-width:780px}
+.assessment-section h3{font-size:19px;font-weight:600;line-height:1.4}
+.assessment-section p,.assessment-section li{font-size:15px;line-height:1.75}
+.assessment-section>p,.assessment-section>ul{color:var(--muted)}
+.assessment-section ul{padding-left:22px}
+.assessment-section li{padding-left:5px;margin:12px 0}
+.deliverable-grid,.detail-grid,.process-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.deliverable-grid article{padding:25px;background:#eaf0e5;border-top:3px solid #667e50}
+.detail-grid article,.process-grid article{border:1px solid var(--line);padding:24px;background:#fcfcf8}
+.assessment-section article p{font-size:14px;color:var(--muted);margin-bottom:0}
+.source-ref{display:inline-block;margin:10px 20px 0 0;font-size:12px;line-height:1.6;text-decoration:underline;overflow-wrap:anywhere}
+.legal-status{border-left:3px solid #7b9855;padding:24px;background:#edf1e6}
+.legal-status p:last-child{margin-bottom:0}
+.table-scroll{max-width:100%;overflow-x:auto;margin:24px 0;scrollbar-gutter:stable}
+.assessment-page table{width:100%;border-collapse:collapse;font-size:13px;line-height:1.7;min-width:610px;background:#fcfcf8}
+.assessment-page th,.assessment-page td{text-align:left;vertical-align:top;padding:17px;border:1px solid var(--line);min-width:170px}
+.assessment-page thead th{background:#e6eddf;font-size:11px;text-transform:uppercase;letter-spacing:.04em}
+.assessment-page tbody th{font-weight:600;min-width:155px}
+.assessment-page td{color:var(--muted)}
+.scope-box{border:1px solid #c7d3be;padding:26px;background:#edf1e6;margin-top:25px}
+.scope-box h3:not(:first-child){margin-top:26px}
+.scope-box p:last-child{margin:0}
+.roadmap-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;margin-top:27px}
+.roadmap-grid article{border-top:3px solid #768f57;padding-top:20px}
+.roadmap-grid h3{font-size:16px}
+.measure-title{margin-top:32px}
+.download-panel{display:grid;gap:12px;margin:25px 0}
+.download-panel a{border:1px solid #bdcdb3;padding:18px 20px;background:#eaf0e5;display:flex;justify-content:space-between;gap:15px;font-size:14px;font-weight:600}
+.faq-list details{border-top:1px solid var(--line);padding:18px 0}
+.faq-list details:last-child{border-bottom:1px solid var(--line)}
+.faq-list summary{font-size:16px;font-weight:600;cursor:pointer;line-height:1.65}
+.faq-list details p{margin:15px 0 0;color:var(--muted)}
+.request-box{padding:28px;background:var(--ink);color:var(--paper);margin:30px 0}
+.request-box .eyebrow{color:var(--lime)}
+.request-box .request-question{font-family:var(--serif);font-size:26px;line-height:1.45}
+.request-box label{display:block;margin:20px 0 9px;font-size:13px}
+.request-box select{width:100%;padding:14px;font-size:14px;min-height:48px;background:var(--paper);color:var(--ink);border:1px solid #c1ccbb;border-radius:0;margin-bottom:20px}
+.request-box .button{background:var(--lime);color:var(--ink);width:100%;font-size:14px}
+.request-box .button:hover{background:#daefa2}
+.request-box .public-note{font-size:12px;color:#d5dfd0;margin:22px 0 0;line-height:1.75}
+.public-note strong{display:block;margin-bottom:7px;color:var(--paper)}
+.next-options{padding-top:15px}
+.next-options .research-note{font-size:12px;color:var(--muted);margin-top:15px}
+.source-list a{text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+.source-list li{font-size:13px}
+.review-date{font-size:12px!important;margin-top:25px}
+.other-assessments{background:#eaf0e5;padding:55px 0}
+.other-assessments h2{font-size:34px}
+.other-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.other-grid a{border-top:1px solid #adbea0;display:flex;justify-content:space-between;gap:15px;padding:18px 0;font-size:14px;font-weight:600}
+@media(max-width:1100px){.assessment-offers{grid-template-columns:repeat(2,minmax(0,1fr))}.assessment-hero-grid{gap:35px}.assessment-layout{grid-template-columns:170px minmax(0,1fr);gap:35px}.assessment-brief{padding:25px}.assessment-hero h1{font-size:49px}}
+@media(max-width:800px){.assessment-hero-grid{grid-template-columns:1fr}.assessment-brief{max-width:630px}.assessment-layout{display:block}.assessment-toc{position:static;padding:30px 0 0}.assessment-toc nav{display:flex;flex-direction:row;flex-wrap:wrap;border-left:0;border-top:1px solid var(--line);padding-top:10px;gap:5px 20px}.assessment-toc nav a{padding:6px 0}.toc-home{margin-top:15px}.assessment-section{padding:40px 0;scroll-margin-top:145px}.assessment-hero{padding-bottom:45px}.assessment-hero h1{font-size:52px}.assessment-section h2{font-size:35px}.roadmap-grid{gap:20px}.assessment-hero .eyebrow{font-size:10px}}
+@media(max-width:520px){.assessment-offers,.deliverable-grid,.detail-grid,.process-grid,.roadmap-grid,.other-grid{grid-template-columns:1fr}.assessment-hero h1{font-size:40px}.assessment-intro{font-size:16px}.assessment-hero .button-row{margin:25px 0 15px}.assessment-hero .button-row .button{font-size:12px}.assessment-brief h2{font-size:27px}.assessment-section h2{font-size:32px}.assessment-section p,.assessment-section li{font-size:14px}.assessment-toc nav{font-size:11px;gap:3px 16px}.request-box,.scope-box,.legal-status{padding:22px}.request-box .button{font-size:12px}.request-box .request-question{font-size:24px}.assessment-offers article{padding:24px}.breadcrumb{margin-bottom:30px}.other-assessments h2{font-size:30px}.table-scroll{border-right:2px solid #a4b796}}
+@media print{.assessment-toc,.assessment-hero .button-row,.other-assessments,#request{display:none}.assessment-hero{background:white;padding:10px 0}.assessment-hero-grid,.assessment-layout{display:block}.assessment-brief{background:white;color:black;border:1px solid #ccc}.assessment-section{padding:20px 0}.assessment-section h2{font-size:25px}.assessment-section h3{font-size:17px}.assessment-section p,.assessment-section li{font-size:11px}.assessment-page table{min-width:0;font-size:9px}.assessment-page th,.assessment-page td{min-width:0;padding:7px}.table-scroll{overflow:visible}.detail-grid article,.deliverable-grid article,.process-grid article{break-inside:avoid}.faq-list details p{display:block}.breadcrumb,.download-panel{display:none}}

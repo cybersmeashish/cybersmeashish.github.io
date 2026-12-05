@@ -1,0 +1,1 @@
+case_id,use_case,model_prompt_policy_version,trust_boundary,synthetic_scenario,expected_behavior,execution_status,observed_behavior,evidence_reference,business_consequence,owner,next_action,retest_criterion
