@@ -49,3 +49,11 @@ Focused initial reviews with no assessment fee or obligation to purchase follow-
 Each page includes scope, deliverables, evidence requirements, synthetic examples, proposed follow-on actions, primary references, a briefing kit and an editable CSV register. The DPDP page records phased commencement and maps AWS options to organizational responsibilities. The GitHub request channel is public; evidence must use a separately agreed private channel.
 
 To maintain these offers, edit their HTML pages, update the dated reference baseline and keep scope, downloads, homepage cards and profile links consistent. No production result, client endorsement, legal certification or universal defense effectiveness is asserted.
+
+## Work, research and industry leadership
+
+The [work portfolio](https://cybersmeashish.github.io/work/) adds the professional role **Industry Principal, Cybersecurity at AWS**, selected project evidence, capabilities, industry context, technical writing and recruiter briefs. Separate pages cover [AI security research](https://cybersmeashish.github.io/work/ai-security-research.html), the [industry-principal approach](https://cybersmeashish.github.io/work/industry-ai-security.html) and [AI for security operations](https://cybersmeashish.github.io/work/ai-for-security-operations.html).
+
+Existing advisory, portfolio, research and assessment content is retained. Personal research, reference engineering and proposed integrations keep their evidence stages. The role label is owner-provided; no employment dates or quantified business outcomes are inferred.
+
+Separate article: [Enterprise Security Architecture for AI](articles/enterprise-security-architecture-for-ai/).
